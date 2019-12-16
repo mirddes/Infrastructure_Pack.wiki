@@ -20,7 +20,7 @@ Credit to
 
 
 * Jagged & Mirddes for compiling other peoples mods and making other miscellaneous contributions
-* EXEngineeringStation - Captain Chunck
+* EXEngineeringStation V4- Captain Chunck, icons fixed by !MarLo
 * EXMEX Rebalanced - Puledro, Yaru and Mythixgirl
 * Upgradeable HC Plant   - Gottenolm85, change to Serphim by Donnerbalken
 * Nuclear Repulsor Shields  - Uveso
