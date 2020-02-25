@@ -10,10 +10,12 @@ This aim is provided by incorporating the functionality
 * T2/T3/T4 Hydrocarbons with appropriate storage and adjacency bonuses at each tier, with shields at t4
 * T4 Mass Extractors, with shields
 * T4 Power, with shields
-* T4 engineering stations, with Shields
-* T4 "Village" Nuclear Repulsor Shields
+* T4 engineering stations for all, with Shields
+* T4 Nuclear Repulsor Shields
 * Anti-Teleport towers
 * Flying Engineers
+* Aquatic Storage
+* Aquatic AntiNukes
 
 
 
